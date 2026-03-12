@@ -1,4 +1,1 @@
-<div class="container">
-  <h2>Reports</h2>
-  <p>Sales, inventory and other reports.</p>
-</div>
+<section><h1 class="page-title">Reports</h1><p class="page-subtitle">Sales and inventory reports dashboard.</p></section>
