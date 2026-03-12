@@ -1,5 +1,5 @@
 <section>
- <h1 class="page-title">Customers Management</h1>
+  <h1 class="page-title">Customers Management</h1>
   <p class="page-subtitle">Manage customer information and credit accounts</p>
 
   <div class="stats-grid cols-3">
