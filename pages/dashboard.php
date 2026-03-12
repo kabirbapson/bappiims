@@ -49,6 +49,7 @@
         <tr><td>RCP-003</td><td>12:05 PM</td><td>2</td><td>₦950</td><td><span class="badge success">Cash</span></td></tr>
         <tr><td>RCP-004</td><td>12:30 PM</td><td>4</td><td>₦1,900</td><td><span class="badge success">Cash</span></td></tr>
         <tr><td>RCP-005</td><td>01:15 PM</td><td>6</td><td>₦3,200</td><td><span class="badge info">Transfer</span></td></tr>
+
       </tbody>
     </table>
   </section>
