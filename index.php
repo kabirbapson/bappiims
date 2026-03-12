@@ -9,6 +9,7 @@ $pages = [
   'inventory',
   'pos',
   'customers',
+  'customer_ledger',
   'branches',
   'stock_transfer',
   'reports',
