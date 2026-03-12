@@ -6,13 +6,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Bappi POS System</title>
-  <link rel="stylesheet" href="/assets/css/style.css">
+  <title>Bappi Stores Inventory Management System</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container">
-      <h1>Bappi POS System</h1>
-    </div>
-  </header>
-  <div class="layout">
+  <div class="app-layout">

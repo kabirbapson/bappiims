@@ -1,4 +1,4 @@
-<div class="container">
-  <h2>Customers</h2>
-  <p>Customer list and management.</p>
-</div>
+<section>
+  <h1 class="page-title">Customers</h1>
+  <p class="page-subtitle">Customer management module coming next.</p>
+</section>

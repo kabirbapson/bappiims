@@ -1,4 +1,1 @@
-<div class="container">
-  <h2>Branches</h2>
-  <p>Manage store branches here.</p>
-</div>
+<section><h1 class="page-title">Branches</h1><p class="page-subtitle">Manage all branch locations and managers.</p></section>
